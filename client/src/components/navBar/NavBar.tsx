@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { NavLink } from "react-router-dom";
-import style from "./NavBar.module.css";
+import style from "./navBar.module.css";
 
 function NavBar() {
   const [isAdmin, setIsAdmin] = useState(false);
